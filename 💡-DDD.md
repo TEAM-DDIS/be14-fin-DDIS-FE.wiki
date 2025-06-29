@@ -1,6 +1,6 @@
 ## 📍 Bounded Context
 
-![image](https://github.com/user-attachments/assets/97bcaab9-7a0b-4347-a5a6-2fa89e6f43f8)
+![image](https://github.com/user-attachments/assets/2a8c3bac-bb3d-4c7b-80e4-caeac2d2c3be)
 
 ---
 
