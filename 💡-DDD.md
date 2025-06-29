@@ -1,11 +1,12 @@
 ## 📍 Bounded Context
 
-![image](https://github.com/user-attachments/assets/2a8c3bac-bb3d-4c7b-80e4-caeac2d2c3be)
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/ed2d424a-6a80-4760-9901-b1c94b5213a3" />
+
 
 ---
 
 ## 📍 Context Mapping
 
-![image](https://github.com/user-attachments/assets/62b08d68-9cc1-4964-9cbc-adb6bbbecfb2)
+<img src="https://github.com/user-attachments/assets/62b08d68-9cc1-4964-9cbc-adb6bbbecfb2" width="700" />
 
 ---
